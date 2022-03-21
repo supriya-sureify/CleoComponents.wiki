@@ -1,1 +1,1 @@
-Components and the basic props
+## Installation
